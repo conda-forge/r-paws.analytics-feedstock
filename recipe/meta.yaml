@@ -3,7 +3,7 @@
 
 package:
   name: r-paws.analytics
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 1183a09f9f8a881f611ab2e1d6dc6ba9161c2378895a2bf9d1ce9392aa826938
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
